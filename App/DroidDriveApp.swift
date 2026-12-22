@@ -18,7 +18,8 @@ struct DroidDriveApp: App {
             MenuContent(manager: manager)
         } label: {
             // The label exists from launch; the menu body only when opened.
-            Image(systemName: menuSymbol)
+            Image(menuIcon)
+                .accessibilityLabel("DroidDrive")
                 .task { manager.start() }
         }
         .menuBarExtraStyle(.menu)
@@ -44,9 +45,11 @@ struct DroidDriveApp: App {
         .windowResizability(.contentSize)
     }
 
-    private var menuSymbol: String {
-        if !manager.activeTransfers.isEmpty { return "arrow.up.arrow.down.circle" }
-        return manager.devices.contains(where: \.isMounted) ? "iphone.circle.fill" : "iphone"
+    /// Template images in Assets.xcassets, drawn 18 pt tall: the menu bar shows an image at its
+    /// own size, and SF Symbols came out too small there.
+    private var menuIcon: String {
+        if !manager.activeTransfers.isEmpty { return "MenuBarTransferring" }
+        return manager.devices.contains(where: \.isMounted) ? "MenuBarMounted" : "MenuBarIdle"
     }
 }
 

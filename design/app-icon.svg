@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <!-- DroidDrive app icon: a phone docked in an external drive. Original artwork: no SF Symbols and no
+       Android robot. After an edit run scripts/render-app-icon.sh. The 824 px tile centred in 1024 px is
+       Apple's macOS icon grid. -->
+  <defs>
+    <linearGradient id="tile" x1="0" y1="0" x2="0.6" y2="1">
+      <stop offset="0" stop-color="#3FE0A0"/>
+      <stop offset="0.5" stop-color="#12A8B8"/>
+      <stop offset="1" stop-color="#1554C8"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#17375F"/>
+      <stop offset="1" stop-color="#0B1B36"/>
+    </linearGradient>
+    <linearGradient id="drive" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#CBD8E6"/>
+    </linearGradient>
+    <linearGradient id="folder" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7FF0C4"/>
+      <stop offset="1" stop-color="#2FC7C0"/>
+    </linearGradient>
+    <filter id="tileShadow" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="12" stdDeviation="12" flood-color="#000000" flood-opacity="0.3"/>
+    </filter>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="170%">
+      <feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#04203F" flood-opacity="0.4"/>
+    </filter>
+  </defs>
+
+  <rect x="100" y="100" width="824" height="824" rx="185" fill="url(#tile)" filter="url(#tileShadow)"/>
+
+  <!-- Phone; its lower end sits behind the drive -->
+  <g filter="url(#soft)">
+    <rect x="352" y="196" width="320" height="520" rx="58" fill="#FFFFFF"/>
+  </g>
+  <rect x="378" y="222" width="268" height="480" rx="36" fill="url(#screen)"/>
+  <rect x="472" y="246" width="80" height="18" rx="9" fill="#FFFFFF" fill-opacity="0.55"/>
+
+  <!-- Folder on the screen -->
+  <path d="M424 372 a24 24 0 0 1 24 -24 h44 a24 24 0 0 1 18 8 l18 20 h48 a24 24 0 0 1 24 24 v76 a24 24 0 0 1 -24 24 h-128 a24 24 0 0 1 -24 -24 z" fill="url(#folder)"/>
+
+  <!-- Drive -->
+  <g filter="url(#soft)">
+    <rect x="216" y="624" width="592" height="180" rx="54" fill="url(#drive)"/>
+  </g>
+  <rect x="276" y="700" width="280" height="28" rx="14" fill="#8FA3BA"/>
+  <circle cx="728" cy="714" r="26" fill="#1FC98B"/>
+</svg>

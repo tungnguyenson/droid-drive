@@ -77,6 +77,7 @@ targets:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: "$(DROIDDRIVE_BUNDLE_PREFIX).app"
         PRODUCT_NAME: DroidDrive
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
 
   DroidDriveFileProvider:
     type: app-extension

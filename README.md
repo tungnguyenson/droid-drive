@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="App/Assets.xcassets/AppIcon.appiconset/icon_128x128@2x.png" width="128" alt="DroidDrive icon: a phone docked in an external drive">
+</p>
+
 # DroidDrive
 
 DroidDrive is a macOS app that mounts an Android phone in Finder as a drive, so you can browse, open, edit and copy files the way you would on a USB stick. macOS cannot read Android phones on its own (Android speaks MTP, the Mac only understands the cameras' PTP), and Google's Android File Transfer is no longer maintained. DroidDrive uses File Provider, the mechanism behind iCloud Drive and Google Drive, so it needs no macFUSE and no kernel extension.
@@ -113,6 +117,7 @@ swift run -c release droiddrive-cli push ./big.bin /storage/emulated/0/Download/
 | `Packages/` | Swift package with the layers: `DroidCore`, `AdbKit`, `UsbKit`, `MtpKit`, `AdbPairing` (+ `CSpake2` from BoringSSL), `ItemStore`, `DeviceService`, and the CLI tools |
 | `docs/` | Specification, plan, spike results, screenshots |
 | `spikes/fskit/` | A throwaway FSKit module from spike S0-d (not used by the app) |
+| `design/app-icon.svg`, `scripts/render-app-icon.sh` | Source of the app icon, and the script that renders its PNG sizes |
 | `scripts/release.sh` | Archive, Developer ID signing, notarization and DMG |
 
 ## License

@@ -311,7 +311,7 @@ The behaviour of `ptpcamerad` on macOS 26 is not verified yet; it is the first t
 
 ## 6. User interface
 
-**Menu bar (always present).** A phone icon; a filled icon when a device is mounted, a transfer icon while transferring. Menu:
+**Menu bar (always present).** An outlined phone; a filled phone with a folder when a device is mounted, a filled phone with an up-down arrow while transferring. Menu:
 
 ```
 Pixel 8 (ADB · USB)                ● Mounted
